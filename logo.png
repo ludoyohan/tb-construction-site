@@ -1,0 +1,193 @@
+import Image from "next/image";
+
+const realisations = [
+  {
+    title: "Agrandissement – préparation et ferraillage",
+    image: "/chantier-1.jpeg",
+    desc: "Préparation de dalle et ferraillage pour un chantier d’agrandissement résidentiel.",
+  },
+  {
+    title: "Agrandissement – élévation des murs",
+    image: "/chantier-2.jpeg",
+    desc: "Montage des murs et création d’un nouveau volume avec traitement des ouvertures.",
+  },
+  {
+    title: "Agrandissement – façades terminées",
+    image: "/chantier-3.jpeg",
+    desc: "Finitions extérieures et intégration soignée à l’existant.",
+  },
+  {
+    title: "Agrandissement – chantier en cours",
+    image: "/chantier-4.jpeg",
+    desc: "Intervention avec matériel adapté et suivi du chantier jusqu’à la livraison.",
+  },
+];
+
+const services = [
+  ["Fondations", "Implantation, fouilles, semelles et ouvrages de base adaptés au projet."],
+  ["Élévation de murs", "Montage d’ouvrages maçonnés, murs porteurs et structures verticales."],
+  ["Dalles béton", "Dalles et surfaces béton armé avec préparation et exécution soignée."],
+  ["Coffrage", "Coffrage pour poutres, poteaux et ouvrages structurels."],
+  ["Ferraillage", "Mise en place des armatures et respect des exigences structurelles."],
+  ["Agrandissement", "Travaux d’extension et de maçonnerie liés aux ouvrages existants."],
+];
+
+const zones = ["Saint-Pierre", "Saint-Louis", "Le Tampon", "Saint-Denis", "Ouest", "Est", "Nord", "Sud"];
+
+export default function Page() {
+  return (
+    <main style={{ minHeight: "100vh", background: "#f8fafc", color: "#0f172a" }}>
+      <header style={{ position: "sticky", top: 0, zIndex: 30, borderBottom: "1px solid #e2e8f0", background: "rgba(255,255,255,0.95)", backdropFilter: "blur(10px)" }}>
+        <div style={{ maxWidth: 1200, margin: "0 auto", padding: "16px 24px", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 16, flexWrap: "wrap" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
+            <Image src="/logo.png" alt="Logo T&B Construction" width={80} height={80} style={{ width: "auto", height: 56, borderRadius: 14 }} />
+            <div>
+              <div style={{ fontSize: 20, fontWeight: 800 }}>T&amp;B Construction</div>
+              <div style={{ fontSize: 14, color: "#64748b" }}>Construire solide, bâtir durable</div>
+            </div>
+          </div>
+          <nav style={{ display: "flex", gap: 20, fontSize: 14, flexWrap: "wrap" }}>
+            <a href="#services">Services</a>
+            <a href="#realisations">Réalisations</a>
+            <a href="#zones">Intervention</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      <section style={{ background: "linear-gradient(135deg, #020617 0%, #0f172a 55%, #123a63 100%)", color: "white" }}>
+        <div style={{ maxWidth: 1200, margin: "0 auto", padding: "80px 24px", display: "grid", gridTemplateColumns: "1.1fr 0.9fr", gap: 40, alignItems: "center" }}>
+          <div>
+            <div style={{ display: "inline-flex", borderRadius: 999, border: "1px solid rgba(255,255,255,0.1)", background: "rgba(255,255,255,0.1)", padding: "8px 14px", fontSize: 14, marginBottom: 18 }}>
+              Maçonnerie générale • Gros œuvre • Intervention sur toute l’île
+            </div>
+            <h1 style={{ fontSize: 56, lineHeight: 1.05, margin: 0, fontWeight: 800, maxWidth: 760 }}>
+              Une maçonnerie premium pour des ouvrages solides, durables et soignés.
+            </h1>
+            <p style={{ color: "#cbd5e1", fontSize: 18, lineHeight: 1.8, maxWidth: 700, marginTop: 24 }}>
+              T&amp;B Construction accompagne particuliers et professionnels pour les travaux de maçonnerie générale et de gros œuvre, avec une exigence élevée sur le suivi, la qualité d’exécution et la finition du chantier.
+            </p>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 28 }}>
+              <a href="#contact" style={{ display: "inline-block", background: "white", color: "#0f172a", borderRadius: 18, padding: "14px 20px", fontWeight: 700, fontSize: 14, boxShadow: "0 10px 30px rgba(0,0,0,0.15)" }}>Obtenir un devis gratuit</a>
+              <a href="https://wa.me/262692936610" style={{ display: "inline-block", background: "#10b981", color: "white", borderRadius: 18, padding: "14px 20px", fontWeight: 700, fontSize: 14, boxShadow: "0 10px 30px rgba(0,0,0,0.15)" }}>Écrire sur WhatsApp</a>
+              <a href="tel:+262692936610" style={{ display: "inline-block", border: "1px solid rgba(255,255,255,0.2)", color: "white", borderRadius: 18, padding: "14px 20px", fontWeight: 700, fontSize: 14 }}>Appeler</a>
+            </div>
+          </div>
+          <div style={{ overflow: "hidden", borderRadius: 32, border: "1px solid rgba(255,255,255,0.1)", boxShadow: "0 20px 50px rgba(0,0,0,0.25)" }}>
+            <Image src="/chantier-3.jpeg" alt="Réalisation T&B Construction" width={900} height={700} style={{ width: "100%", height: 420, objectFit: "cover" }} />
+          </div>
+        </div>
+      </section>
+
+      <section id="services" style={{ maxWidth: 1200, margin: "0 auto", padding: "80px 24px" }}>
+        <div style={{ color: "#64748b", textTransform: "uppercase", letterSpacing: "0.2em", fontSize: 12, fontWeight: 700 }}>Prestations</div>
+        <h2 style={{ fontSize: 40, lineHeight: 1.15, margin: "10px 0 0", fontWeight: 800 }}>Une offre claire, structurée et rassurante</h2>
+        <p style={{ color: "#475569", lineHeight: 1.8, fontSize: 16, marginTop: 18, maxWidth: 720 }}>
+          Nous intervenons sur les travaux de maçonnerie générale et de gros œuvre avec une approche sérieuse, lisible et qualitative.
+        </p>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: 24, marginTop: 36 }}>
+          {services.map(([title, desc]) => (
+            <div key={title} style={{ background: "white", border: "1px solid #e2e8f0", borderRadius: 24, padding: 24, boxShadow: "0 6px 20px rgba(15,23,42,0.04)" }}>
+              <h3 style={{ margin: 0, fontSize: 22 }}>{title}</h3>
+              <p style={{ marginTop: 12, fontSize: 15, lineHeight: 1.8, color: "#475569" }}>{desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="realisations" style={{ background: "white" }}>
+        <div style={{ maxWidth: 1200, margin: "0 auto", padding: "80px 24px" }}>
+          <div style={{ display: "flex", justifyContent: "space-between", gap: 20, alignItems: "end", flexWrap: "wrap" }}>
+            <div>
+              <div style={{ color: "#64748b", textTransform: "uppercase", letterSpacing: "0.2em", fontSize: 12, fontWeight: 700 }}>Réalisations</div>
+              <h2 style={{ fontSize: 40, lineHeight: 1.15, margin: "10px 0 0", fontWeight: 800 }}>Exemple de chantier d’agrandissement</h2>
+            </div>
+            <p style={{ color: "#475569", lineHeight: 1.8, fontSize: 16, marginTop: 0, maxWidth: 560 }}>
+              Du ferraillage à l’élévation puis aux finitions, ce chantier illustre le niveau de soin apporté à chaque étape.
+            </p>
+          </div>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 24, marginTop: 36 }}>
+            {realisations.map((item) => (
+              <div key={item.title} style={{ overflow: "hidden", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: 24, boxShadow: "0 6px 20px rgba(15,23,42,0.04)" }}>
+                <Image src={item.image} alt={item.title} width={900} height={700} style={{ width: "100%", height: 320, objectFit: "cover" }} />
+                <div style={{ padding: 20 }}>
+                  <div style={{ fontSize: 20, fontWeight: 700 }}>{item.title}</div>
+                  <p style={{ marginTop: 10, fontSize: 15, lineHeight: 1.8, color: "#475569" }}>{item.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="zones" style={{ maxWidth: 1200, margin: "0 auto", padding: "80px 24px" }}>
+        <div style={{ display: "grid", gridTemplateColumns: "1.1fr 0.9fr", gap: 40 }}>
+          <div>
+            <div style={{ color: "#64748b", textTransform: "uppercase", letterSpacing: "0.2em", fontSize: 12, fontWeight: 700 }}>Zone d’intervention</div>
+            <h2 style={{ fontSize: 40, lineHeight: 1.15, margin: "10px 0 0", fontWeight: 800 }}>Intervention sur toute l’île</h2>
+            <p style={{ color: "#475569", lineHeight: 1.8, fontSize: 16, marginTop: 18, maxWidth: 720 }}>
+              Basée à La Réunion, l’entreprise intervient sur l’ensemble de l’île selon la nature du projet, avec une présence forte dans le Sud mais une capacité de déplacement plus large.
+            </p>
+            <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 28 }}>
+              {zones.map((city) => (
+                <span key={city} style={{ border: "1px solid #e2e8f0", background: "white", borderRadius: 999, padding: "10px 16px", fontSize: 14, color: "#334155", boxShadow: "0 4px 10px rgba(15,23,42,0.03)" }}>
+                  {city}
+                </span>
+              ))}
+            </div>
+          </div>
+          <div style={{ background: "white", border: "1px solid #e2e8f0", borderRadius: 24, padding: 24, boxShadow: "0 6px 20px rgba(15,23,42,0.04)" }}>
+            <h3 style={{ marginTop: 0, fontSize: 24 }}>Pourquoi T&amp;B Construction ?</h3>
+            <ul style={{ margin: "18px 0 0", paddingLeft: 18, lineHeight: 1.9, color: "#475569" }}>
+              <li>Devis détaillés et lisibles</li>
+              <li>Communication simple et réactive</li>
+              <li>Positionnement sérieux sur la maçonnerie générale et le gros œuvre</li>
+              <li>Chantier suivi avec exigence et finitions soignées</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style={{ background: "#0f172a", color: "white" }}>
+        <div style={{ maxWidth: 1200, margin: "0 auto", padding: "80px 24px", display: "grid", gridTemplateColumns: "1fr 0.95fr", gap: 40 }}>
+          <div>
+            <div style={{ color: "#cbd5e1", textTransform: "uppercase", letterSpacing: "0.2em", fontSize: 12, fontWeight: 700 }}>Contact</div>
+            <h2 style={{ fontSize: 40, lineHeight: 1.15, margin: "10px 0 0", fontWeight: 800, color: "white" }}>Parlons de votre projet</h2>
+            <p style={{ color: "#cbd5e1", lineHeight: 1.8, fontSize: 16, marginTop: 18, maxWidth: 720 }}>
+              Pour une demande de devis, envoyez quelques photos, un plan si vous en avez un, et une courte description des travaux. Réponse rapide par téléphone, email ou WhatsApp.
+            </p>
+            <div style={{ marginTop: 28, display: "grid", gap: 10, color: "#e2e8f0", fontSize: 15 }}>
+              <div><strong>Téléphone :</strong> <a href="tel:+262692936610">0692936610</a></div>
+              <div><strong>Email :</strong> <a href="mailto:tbconstruction974@gmail.com">tbconstruction974@gmail.com</a></div>
+              <div><strong>WhatsApp :</strong> <a href="https://wa.me/262692936610">0692936610</a></div>
+              <div><strong>Zone :</strong> Toute l’île de La Réunion</div>
+            </div>
+          </div>
+          <div style={{ background: "white", color: "#0f172a", borderRadius: 32, padding: 28, boxShadow: "0 20px 40px rgba(0,0,0,0.18)" }}>
+            <div style={{ fontSize: 24, fontWeight: 700 }}>Demande de devis</div>
+            <form action="mailto:tbconstruction974@gmail.com" method="post" encType="text/plain" style={{ marginTop: 24, display: "grid", gap: 14 }}>
+              <input name="Nom" placeholder="Nom" style={{ width: "100%", borderRadius: 18, border: "1px solid #cbd5e1", padding: "14px 16px", fontSize: 15, outline: "none" }} />
+              <input name="Téléphone" placeholder="Téléphone" style={{ width: "100%", borderRadius: 18, border: "1px solid #cbd5e1", padding: "14px 16px", fontSize: 15, outline: "none" }} />
+              <input name="Email" placeholder="Email" style={{ width: "100%", borderRadius: 18, border: "1px solid #cbd5e1", padding: "14px 16px", fontSize: 15, outline: "none" }} />
+              <textarea name="Projet" placeholder="Décrivez vos travaux" style={{ width: "100%", minHeight: 140, borderRadius: 18, border: "1px solid #cbd5e1", padding: "14px 16px", fontSize: 15, outline: "none", resize: "vertical" }} />
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+                <button type="submit" style={{ display: "inline-block", background: "white", color: "#0f172a", borderRadius: 18, padding: "14px 20px", fontWeight: 700, fontSize: 14, boxShadow: "0 10px 30px rgba(0,0,0,0.15)", border: "1px solid #0f172a", cursor: "pointer" }}>Envoyer la demande</button>
+                <a href="https://wa.me/262692936610" style={{ display: "inline-block", background: "#10b981", color: "white", borderRadius: 18, padding: "14px 20px", fontWeight: 700, fontSize: 14, boxShadow: "0 10px 30px rgba(0,0,0,0.15)" }}>WhatsApp</a>
+              </div>
+              <p style={{ fontSize: 12, color: "#64748b", margin: 0 }}>
+                Version prête à être mise en ligne. Le formulaire peut ensuite être connecté à un vrai service d’envoi si besoin.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer style={{ borderTop: "1px solid #e2e8f0", background: "white" }}>
+        <div style={{ maxWidth: 1200, margin: "0 auto", padding: "28px 24px", display: "flex", justifyContent: "space-between", gap: 16, flexWrap: "wrap", color: "#64748b", fontSize: 14 }}>
+          <div>© {new Date().getFullYear()} T&amp;B Construction</div>
+          <div>Construire solide, bâtir durable</div>
+        </div>
+      </footer>
+    </main>
+  );
+}
