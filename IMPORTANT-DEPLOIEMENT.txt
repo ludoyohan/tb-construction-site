@@ -1,0 +1,11 @@
+Version corrigée.
+
+À faire :
+1. Dézipper ce dossier.
+2. Supprimer les anciens fichiers du dépôt GitHub.
+3. Uploader à la place tous les fichiers de cette archive.
+4. Commit changes.
+5. Retourner sur Vercel et cliquer sur Redeploy.
+
+Le package.json est valide.
+Le fichier next.config.js est inclus.
